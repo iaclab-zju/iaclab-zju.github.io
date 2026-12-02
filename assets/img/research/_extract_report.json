@@ -1,0 +1,315 @@
+[
+  {
+    "slug": "2015-kwon-mhe-batch-crystallization",
+    "status": "no-rect",
+    "page": 5
+  },
+  {
+    "slug": "2015-kwon-r2r-mpc-crystal-shape",
+    "status": "ok",
+    "page": 5,
+    "rect": [
+      60.5,
+      47.2,
+      564.5,
+      329.0
+    ]
+  },
+  {
+    "slug": "2017-wu-mpc-steam-methane-cfd",
+    "status": "ok",
+    "page": 7,
+    "rect": [
+      65.5,
+      465.1,
+      295.4,
+      563.3
+    ]
+  },
+  {
+    "slug": "2019-zhu-post-installation-aiming",
+    "status": "ok",
+    "page": 2,
+    "rect": [
+      142.1,
+      354.1,
+      483.8,
+      547.7
+    ]
+  },
+  {
+    "slug": "2020-zeng-rl-csp-operation",
+    "status": "ok",
+    "page": 4,
+    "rect": [
+      78.3,
+      476.2,
+      152.2,
+      586.0
+    ]
+  },
+  {
+    "slug": "2021-yuan-dynamic-inference-network",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      50.1,
+      72.0,
+      545.1,
+      202.4
+    ]
+  },
+  {
+    "slug": "2021-yuan-learning-visual-context",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      79.2,
+      50.4,
+      532.9,
+      225.3
+    ]
+  },
+  {
+    "slug": "2021-yang-solar-micro-gas-turbine",
+    "status": "ok",
+    "page": 4,
+    "rect": [
+      70.2,
+      66.7,
+      525.0,
+      189.1
+    ]
+  },
+  {
+    "slug": "2022-yuan-object-guided-hoi",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      104.4,
+      54.0,
+      507.5,
+      212.9
+    ]
+  },
+  {
+    "slug": "2022-zhu-heliostat-post-installation",
+    "status": "ok",
+    "page": 4,
+    "rect": [
+      41.8,
+      55.8,
+      491.0,
+      549.4
+    ]
+  },
+  {
+    "slug": "2022-xiao-mpc-solar-power",
+    "status": "ok",
+    "page": 8,
+    "rect": [
+      51.5,
+      -21.0,
+      555.5,
+      502.2
+    ]
+  },
+  {
+    "slug": "2022-yuan-rlip",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      108.0,
+      72.0,
+      504.0,
+      195.3
+    ]
+  },
+  {
+    "slug": "2022-zeng-rl-heliostat-aiming",
+    "status": "ok",
+    "page": 4,
+    "rect": [
+      99.2,
+      55.4,
+      496.1,
+      238.8
+    ]
+  },
+  {
+    "slug": "2023-zhu-mpc-heliostat-cloud",
+    "status": "ok",
+    "page": 7,
+    "rect": [
+      80.6,
+      94.9,
+      514.4,
+      276.3
+    ]
+  },
+  {
+    "slug": "2023-wu-heliostat-aiming-deep-learning",
+    "status": "ok",
+    "page": 4,
+    "rect": [
+      116.0,
+      55.8,
+      479.4,
+      223.6
+    ]
+  },
+  {
+    "slug": "2023-yuan-rlipv2",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      50.2,
+      71.7,
+      545.1,
+      227.4
+    ]
+  },
+  {
+    "slug": "2023-liu-hyperspectral-anomaly",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      53.0,
+      89.7,
+      496.9,
+      404.2
+    ]
+  },
+  {
+    "slug": "2024-liu-fault-tolerant-soft-sensor",
+    "status": "ok",
+    "page": 6,
+    "rect": [
+      166.4,
+      86.9,
+      464.0,
+      298.9
+    ]
+  },
+  {
+    "slug": "2024-yuan-instructvideo",
+    "status": "ok",
+    "page": 1,
+    "rect": [
+      900.8,
+      265.6,
+      947.7,
+      383.0
+    ]
+  },
+  {
+    "slug": "2024-liu-lum-vit",
+    "status": "ok",
+    "page": 2,
+    "rect": [
+      137.7,
+      81.9,
+      474.3,
+      396.9
+    ]
+  },
+  {
+    "slug": "2024-liu-papm",
+    "status": "ok",
+    "page": 2,
+    "rect": [
+      78.5,
+      67.1,
+      515.8,
+      286.3
+    ]
+  },
+  {
+    "slug": "2024-wang-heliostat-iupso",
+    "status": "ok",
+    "page": 7,
+    "rect": [
+      166.9,
+      415.4,
+      303.1,
+      597.2
+    ]
+  },
+  {
+    "slug": "2025-ren-umpl-surrogate",
+    "status": "ok",
+    "page": 2,
+    "rect": [
+      108.0,
+      60.7,
+      504.0,
+      270.9
+    ]
+  },
+  {
+    "slug": "2025-liu-aerogto",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      54.0,
+      54.0,
+      558.0,
+      229.3
+    ]
+  },
+  {
+    "slug": "2025-chen-samora",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      61.1,
+      72.0,
+      553.1,
+      272.5
+    ]
+  },
+  {
+    "slug": "2026-liu-physgto",
+    "status": "ok",
+    "page": 4,
+    "rect": [
+      60.2,
+      49.8,
+      450.1,
+      536.7
+    ]
+  },
+  {
+    "slug": "2026-chen-nago",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      108.0,
+      72.0,
+      504.0,
+      227.1
+    ]
+  },
+  {
+    "slug": "2020-ren-batchwise-lstm-monitoring",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      138.9,
+      66.8,
+      452.1,
+      231.3
+    ]
+  },
+  {
+    "slug": "2024-wen-dey-net-medical-segmentation",
+    "status": "ok",
+    "page": 3,
+    "rect": [
+      0.0,
+      0.0,
+      612.0,
+      265.6
+    ]
+  }
+]

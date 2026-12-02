@@ -1,9 +1,40 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+"CES":
   color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"IECR":
+  color: "#00369f"
+"CHERD":
+  color: "#005f73"
+"JCLP":
+  color: "#0a9396"
+"ATE":
+  color: "#0a9396"
+"APEN":
+  color: "#0a9396"
+"Energies":
+  color: "#2a9d8f"
+"EAAI":
+  color: "#0a9396"
+"IEEE IS":
+  color: "#6d597a"
+"Processes":
+  color: "#2a9d8f"
+"APPLSCI":
+  color: "#2a9d8f"
+"CAIC":
+  color: "#006b3f"
+"SolarPACES":
+  color: "#e76f51"
+"ICCV":
+  color: "#e76f51"
+"CVPR":
+  color: "#e76f51"
+"WACV":
+  color: "#e76f51"
+"AAAI":
+  color: "#e09f3e"
+"NeurIPS":
+  color: "#bc6c25"
+"ICLR":
+  color: "#d4a373"
+"ICML":
+  color: "#d4a373"
